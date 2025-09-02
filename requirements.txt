@@ -1,0 +1,45 @@
+# Cross-Platform Biometric Device Integration Desktop Tool
+# Requirements based on TRD v1.1 specifications
+
+# Core Framework
+# tkinter is built-in, no installation required
+
+# Database
+psycopg2-binary==2.9.7        # PostgreSQL adapter (binary version for development)
+psycopg2==2.9.7               # PostgreSQL adapter (source version for production)
+sqlalchemy==1.4.53            # Database ORM
+
+# Device Integration
+pyzk==0.9.0                   # ZKTeco device integration
+pyserial==3.5                 # Serial communication
+requests==2.31.0              # HTTP/HTTPS and REST API integration
+websocket-client==1.6.4       # WebSocket support
+
+# Data Processing
+pandas==1.5.3                 # Data manipulation
+pydantic==1.10.12             # Data validation
+
+# Security
+cryptography==41.0.7          # Encryption support
+bcrypt==4.0.1                 # Password hashing
+
+# Utilities
+schedule==1.2.0               # Job scheduling
+python-dotenv==1.0.0          # Environment configuration
+click==8.1.7                  # CLI interface
+
+# Development Dependencies
+pytest==7.4.2                 # Testing framework
+pytest-cov==4.1.0             # Coverage reporting
+pytest-asyncio==0.21.1        # Async testing support
+black==23.9.1                 # Code formatting
+flake8==6.1.0                 # Linting
+mypy==1.6.1                   # Type checking
+pre-commit==3.5.0             # Git hooks
+
+# Build and Packaging
+pyinstaller==6.0.0            # Executable packaging
+auto-py-to-exe==2.21.0        # GUI for PyInstaller
+
+# System monitoring
+psutil==5.9.6                 # System and process utilities

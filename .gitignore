@@ -1,0 +1,102 @@
+# Biometric Integration Tool - Git Ignore File
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment Configuration
+.env
+.env.local
+.env.production
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Configuration (sensitive)
+config/local_config.json
+config/production_config.json
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Testing
+.tox/
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Documentation builds
+docs/_build/
+
+# Backup files
+*.bak
+*.backup
+
+# Device specific configurations
+devices/*.json
+
+# HRMS credentials
+hrms_credentials.json
+
+# Biometric data (never commit)
+biometric_data/
+templates/
+fingerprints/
+
+# Production deployment
+deployment/
+docker-compose.override.yml

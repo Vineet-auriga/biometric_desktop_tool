@@ -1,0 +1,28 @@
+{
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "database": "biometric_integration",
+    "user": "postgres",
+    "password": "",
+    "pool_size": 10,
+    "sslmode": "prefer"
+  },
+  "application": {
+    "name": "Biometric Integration Tool",
+    "version": "1.0.0",
+    "debug": false,
+    "log_level": "INFO"
+  },
+  "ui": {
+    "window_width": 1024,
+    "window_height": 768,
+    "theme": "default"
+  },
+  "sync": {
+    "auto_sync_enabled": true,
+    "sync_interval": 300,
+    "batch_size": 1000,
+    "retry_attempts": 3
+  }
+}
